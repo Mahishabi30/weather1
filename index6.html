@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+    background-color: deepskyblue;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 700px;
+    font-size: 3rem;
+    animation: a 3s ease;
+    animation-iteration-count: infinite;
+}
+input{
+   width: 400px; 
+   height: 50px;
+}
+button{
+    background-color: lightgoldenrodyellow;
+    padding: 20px;
+    color: black;
+    font-size: 2rem;
+}
+button:hover{
+    background-color: rgb(122, 255, 182);
+}
+@keyframes a {
+    from{
+        background-color: rgb(255, 0, 191);
+    }
+    to{
+        background-color: lightpink;
+        }
+    }
+    </style>
+</head>
+<body>
+    <h3>Weather Report</h3>
+    <input type="text" id="city" name="city"><br>
+    <button onclick="getWeather()">Get Data</button>
+    <div id="main"></div>
+    <script src="./index4.js"></script>
+
+    
+</body>
+</html>
